@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- [Testing Framework] Add package `Roslynator.Testing.CSharp.XunitV3` for test projects that use [xunit.v3](https://xunit.net/docs/getting-started/v3/whats-new) ([PR](https://github.com/dotnet/roslynator/pull/1873))
+  - It has the same API (namespace `Roslynator.Testing.CSharp.Xunit`) as `Roslynator.Testing.CSharp.Xunit`, but it depends on `xunit.v3.assert` instead of the xunit v2 `xunit.assert`, so moving a test project to xunit.v3 only requires swapping the package reference.
+
 ### Changed
 
 - [CLI] Simplify the internals of `rename-symbol` without changing its behavior ([PR](https://github.com/dotnet/roslynator/pull/1867))
